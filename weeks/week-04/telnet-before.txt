@@ -1,0 +1,4 @@
+=== Before: services on port 23 ===
+tcp   LISTEN 0      128             0.0.0.0:23        0.0.0.0:*    users:(("inetd",pid=888,fd=7))                          
+tcp   LISTEN 0      128                [::]:23           [::]:*    users:(("inetd",pid=888,fd=8))                          
+ii  inetutils-telnetd                     2:2.5-3ubuntu4.2                  arm64        telnet server
