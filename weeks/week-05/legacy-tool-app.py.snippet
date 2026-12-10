@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+# Originally deployed by a.chen — 2024-02-20
+# TODO: add /status auth before go-live — never happened
+# Originally deployed by a.chen — 2024-02-20
+# TODO: add /status auth before go-live — never happened
+import http.server, yaml, json
+
+CONFIG = yaml.safe_load(open('/opt/legacy-report-tool/config.yml'))
+
+class Handler(http.server.BaseHTTPRequestHandler):
+    def do_GET(self):
+        self.send_response(200)
+        self.send_header('Content-type', 'application/json')
+        self.end_headers()
+        if self.path == '/status':
+            self.wfile.write(json.dumps(CONFIG).encode())
+        else:
+            self.wfile.write(b'{"status":"running","app":"legacy-report-tool","version":"1.2.3"}')
+    def log_message(self, format, *args):
+        pass
+
+http.server.HTTPServer(('0.0.0.0', 8080), Handler).serve_forever()

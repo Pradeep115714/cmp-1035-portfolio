@@ -1,0 +1,20 @@
+HTTP/1.1 200 OK
+Date: Thu, 10 Dec 2026 06:20:31 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Last-Modified: Thu, 10 Dec 2026 06:20:26 GMT
+ETag: "29af-6624192498673"
+Accept-Ranges: bytes
+Content-Length: 10671
+Vary: Accept-Encoding
+Content-Type: text/html
+
+HTTP/1.1 301 Moved Permanently
+Date: Thu, 10 Dec 2026 06:20:31 GMT
+Server: Apache/2.4.58 (Ubuntu)
+Location: https://ops-01/
+Content-Type: text/html; charset=iso-8859-1
+
