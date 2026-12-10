@@ -1,0 +1,6 @@
+=== After: /etc/login.defs values ===
+UMASK           027
+PASS_MAX_DAYS   90
+PASS_MIN_DAYS   1
+PASS_WARN_AGE   14
+ENCRYPT_METHOD SHA512
