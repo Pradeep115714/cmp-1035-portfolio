@@ -1,0 +1,21 @@
+# Nmap 7.94SVN scan initiated Thu Dec 10 06:21:57 2026 as: nmap -sC -p 22,80,443 -oN weeks/week-06/nmap-nse.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000014s latency).
+
+PORT    STATE SERVICE
+22/tcp  open  ssh
+| ssh-hostkey: 
+|   256 91:f5:be:1f:f0:4b:28:73:05:f2:85:72:b7:2e:67:67 (ECDSA)
+|_  256 82:a4:ae:37:ea:72:02:58:6d:1e:8c:bd:3e:7e:ad:43 (ED25519)
+80/tcp  open  http
+|_http-title: Did not follow redirect to https://ops-01/
+443/tcp open  https
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=ops-01/organizationName=UoR-CMP-L035/stateOrProvinceName=London/countryName=GB
+| Not valid before: 2026-12-10T06:17:50
+|_Not valid after:  2027-12-10T06:17:50
+|_http-title: Apache2 Ubuntu Default Page: It works
+| tls-alpn: 
+|_  http/1.1
+
+# Nmap done at Thu Dec 10 06:21:58 2026 -- 1 IP address (1 host up) scanned in 1.31 seconds
