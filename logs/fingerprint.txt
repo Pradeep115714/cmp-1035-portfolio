@@ -1,0 +1,13 @@
+=== Environment Fingerprint ===
+Thu Dec 10 06:03:24 UTC 2026
+ops-01
+Linux ops-01 6.8.0-142-generic #142-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep  2 14:30:29 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+
+=== Network adapters ===
+lo               UNKNOWN        00:00:00:00:00:00 <LOOPBACK,UP,LOWER_UP> 
+enp0s8           UP             08:00:27:3b:40:ce <BROADCAST,MULTICAST,UP,LOWER_UP> 
+enp0s9           UP             08:00:27:1d:97:0f <BROADCAST,MULTICAST,UP,LOWER_UP> 
+enp0s10          DOWN           08:00:27:46:62:1e <BROADCAST,MULTICAST> 
+
+=== SSH host key fingerprint ===
+256 SHA256:HepZJs856soi5wpFjFjoT0hBwyHM7yNcxxE6BgU2LXk root@ops-01 (ED25519)
